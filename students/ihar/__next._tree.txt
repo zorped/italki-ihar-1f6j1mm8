@@ -1,4 +1,4 @@
-:HL["/italki-ihar-1f6j1mm8/_next/static/chunks/0ynq8hnp51q3a.css","style"]
+:HL["/italki-ihar-1f6j1mm8/_next/static/chunks/2afykj5yrkln-.css","style"]
 :HL["/italki-ihar-1f6j1mm8/_next/static/media/8c2eb9ceedecfc8e-s.p.23aeddxv5enbo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/italki-ihar-1f6j1mm8/_next/static/media/caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"students","param":null,"prefetchHints":0,"slots":{"children":{"name":"ihar","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"MgyawhxH2IFKhlVAXi1Hh"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"students","param":null,"prefetchHints":0,"slots":{"children":{"name":"ihar","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"0z69_PBoKFKOSrkgIxMhH"}
